@@ -1,0 +1,62 @@
+{
+  "_arrow-right-BhfmrFLb.js": {
+    "file": "assets/arrow-right-BhfmrFLb.js",
+    "name": "arrow-right",
+    "imports": [
+      "src/main.jsx"
+    ]
+  },
+  "src/featured/FeaturedContractors.jsx": {
+    "file": "assets/FeaturedContractors-B0CBXmJW.js",
+    "name": "FeaturedContractors",
+    "src": "src/featured/FeaturedContractors.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.jsx"
+    ]
+  },
+  "src/forms/ContractorBrowser.jsx": {
+    "file": "assets/ContractorBrowser-BefgvLXl.js",
+    "name": "ContractorBrowser",
+    "src": "src/forms/ContractorBrowser.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.jsx"
+    ]
+  },
+  "src/forms/ContractorRegistration.jsx": {
+    "file": "assets/ContractorRegistration-BZYg74yD.js",
+    "name": "ContractorRegistration",
+    "src": "src/forms/ContractorRegistration.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.jsx",
+      "_arrow-right-BhfmrFLb.js"
+    ]
+  },
+  "src/forms/HomeownerRegistration.jsx": {
+    "file": "assets/HomeownerRegistration-B2O34mFq.js",
+    "name": "HomeownerRegistration",
+    "src": "src/forms/HomeownerRegistration.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "src/main.jsx",
+      "_arrow-right-BhfmrFLb.js"
+    ]
+  },
+  "src/main.jsx": {
+    "file": "assets/main-GYxaIooE.js",
+    "name": "main",
+    "src": "src/main.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "src/forms/HomeownerRegistration.jsx",
+      "src/forms/ContractorRegistration.jsx",
+      "src/forms/ContractorBrowser.jsx",
+      "src/featured/FeaturedContractors.jsx"
+    ],
+    "css": [
+      "assets/main-CmB1s_wu.css"
+    ]
+  }
+}

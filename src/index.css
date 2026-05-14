@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    --background: 222.2 84% 4.9%;
+    --foreground: 210 40% 98%;
+
+    --card: 222.2 84% 4.9%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 222.2 84% 4.9%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 210 40% 98%;
+    --primary-foreground: 222.2 47.4% 11.2%;
+
+    --secondary: 217.2 32.6% 17.5%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217.2 32.6% 17.5%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 217.2 32.6% 17.5%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 217.2 32.6% 17.5%;
+    --input: 217.2 32.6% 17.5%;
+    --ring: 212.7 26.8% 83.9%;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+/* Override WordPress Theme and Admin Global Button/Link styles */
+#buildsyn-root button,
+#buildsyn-root input[type="button"],
+#buildsyn-root input[type="submit"],
+#buildsyn-root a,
+#buildsyn-admin-dashboard-root button,
+#buildsyn-admin-dashboard-root input[type="button"],
+#buildsyn-admin-dashboard-root input[type="submit"],
+#buildsyn-admin-dashboard-root a,
+#buildsyn-contractor-dashboard-root button,
+#buildsyn-contractor-dashboard-root input[type="button"],
+#buildsyn-contractor-dashboard-root input[type="submit"],
+#buildsyn-contractor-dashboard-root a {
+  background: transparent;
+  padding: 0;
+  border: none;
+  font: inherit;
+  outline: none;
+  color: inherit;
+  box-shadow: none;
+  text-decoration: none;
+}
+
+#buildsyn-admin-dashboard-root button:hover,
+#buildsyn-admin-dashboard-root button:focus,
+#buildsyn-admin-dashboard-root button:active,
+#buildsyn-contractor-dashboard-root button:hover,
+#buildsyn-contractor-dashboard-root button:focus,
+#buildsyn-contractor-dashboard-root button:active,
+#buildsyn-admin-dashboard-root a:hover,
+#buildsyn-admin-dashboard-root a:focus,
+#buildsyn-admin-dashboard-root a:active,
+#buildsyn-contractor-dashboard-root a:hover,
+#buildsyn-contractor-dashboard-root a:focus,
+#buildsyn-contractor-dashboard-root a:active {
+  outline: none !important;
+  box-shadow: none !important;
+  color: inherit;
+}
